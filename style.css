@@ -1,0 +1,115 @@
+*{
+    margin: 0%; 
+    padding: 0%;
+}
+
+.main-container{   
+    background-color: black; 
+    display: flex; 
+    flex-direction: column; 
+    height: 100vh;
+} 
+.static-container{
+    flex: 1;  
+    padding-bottom: 10px;
+}  
+header {  
+    padding:  30px 15px;  
+}  
+hr{  
+    margin-bottom: 20px;
+}
+header h1{ 
+      font-size:  20px; 
+      font-weight: bold ; 
+      color: white;   
+      
+} 
+header h1 span{ 
+    color: red;  
+    margin-bottom: 20px;
+}  
+  
+.expense-price{
+    font-size: 30px; 
+    color: white; 
+    font-weight: bold; 
+    margin-bottom: 30px; 
+    text-align: center;
+} 
+form{
+    display: flex; 
+    flex-direction: column;  
+    gap: 5px; 
+    padding: 10px;  
+    max-width: 60%; 
+    margin: auto; 
+    box-shadow: inset;
+    border-radius:  10px; 
+    box-shadow: 0 0px 2px white;
+} 
+form select{
+    flex-grow: 1;
+     padding: 10px;
+} 
+form input{  
+    flex-grow: 1;
+    padding: 10px;
+}  
+
+form h1{
+     margin-bottom: 20px; 
+     text-align: center; 
+     color: #fff;
+} 
+ 
+.add-btn{ 
+    flex-grow: 1; 
+    padding: 10px; 
+    background-color: blue;  
+    color: #fff; 
+    font-weight: bold; 
+    cursor: pointer;
+} 
+
+.list-container{  
+    flex: 1; 
+    background-color: white;  
+    display: flex; 
+    flex-direction: row;  
+    gap: 10px;
+} 
+.debit-container, .credit-container{
+    flex-grow: 1; 
+    border: 1px solid red; 
+    padding: 10px;
+} 
+
+
+ 
+
+.expense-div{  
+    display: flex;  
+    flex-direction: row; 
+    justify-content: space-between; 
+    align-items: center; 
+    border: 1px solid black; 
+    padding: 10px;
+} 
+ 
+.expense-details { 
+    display: flex ; 
+    flex-direction: row; 
+     gap: 30px;
+    align-items: center;  
+   
+    
+}  
+.delete-btn{  
+    padding: 10px; 
+    border-radius:5px;
+    background-color: rgb(225, 190, 190); 
+    color:#fff;
+}
+ 
+

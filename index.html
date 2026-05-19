@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css">
+    <title></title> 
+    
+</head>
+<body>
+    <div class="main-container">
+         <div class="static-container"> 
+                    <header>  
+                    <h1>Track<span>I</span>t</h1>
+                    </header>  
+                    <hr>
+                    <p class="expense-price" id="expensePrice">0.00</p> 
+                    
+                    <form>   
+                        <h1>User Expense</h1>
+                        <select id="paymentSelect"> 
+                            <option selected>select option</option>
+                            <option value="debit">Debit</option> 
+                            <option value="cradit">Credit</option>
+                        </select> 
+                        
+                        <input type="text" class="des" id="description" placeholder="Add Expense" /> 
+                        <input type="number" class="amount" id="expenseAmount" placeholder="Add Amount"/> 
+                        <button class="add-btn" id="addBtn">Add</button>
+                    </form>
+          </div>  
+           
+        <div class="list-container"> 
+              <div class="debit-container" id="debitContainer"> 
+              </div> 
+              <div class="credit-container" id="craditContainer"> 
+              </div>
+
+        </div>
+     </div>
+      
+
+
+    <script src="./dist/class.js"></script>
+</body>
+</html>
